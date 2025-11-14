@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1763154605 source:c:\users\aryad\onedrive\documents\cpp_programs\opengl_programs\cgminiproject\main.cpp
+	<GL/freeglut.h>
+	<cmath>
+	<iostream>
+
